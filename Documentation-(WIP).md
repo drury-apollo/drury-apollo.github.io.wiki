@@ -95,6 +95,6 @@ All Links:
 
 [Single View MPI Viewer Overview](https://single-view-mpi.github.io/)
 
-[Viewer Example](https://drury-apollo.github.io/)
+[Live Viewer Link](https://drury-apollo.github.io/)
 
 [Our Viewer Repository](https://github.com/drury-apollo/MPI_Viewer)
