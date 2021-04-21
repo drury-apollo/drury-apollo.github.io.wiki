@@ -75,27 +75,26 @@ Images for Viewer
 Considered using Facebook360, but realized that the output for that code is a video. Instead of having a video, it would be better to have multiple layers for the image so that we can stack those image layers to create a “moving” image.
 
 TODO: More in-depth
+All Links: 
 
-All Links:
+[Project Overview Website](https://sarahlester.xyz/project.html)
 
-Project Overview Website
+[Unreal Camera Capturing](https://github.com/drury-apollo/unreal-scene)
 
-Unreal Camera Capturing
+[3DU](https://github.com/MCS-Drury/3DU)
 
-3DU
+[Original Paper](https://storage.googleapis.com/immersive-lf-video-siggraph2020/ImmersiveLightFieldVideoWithALayeredMeshRepresentation.pdf)
 
-Original Paper
+[Facebook360](https://facebook.github.io/facebook360_dep/)
 
-Facebook360
+[Fyusion/LLFF](https://bmild.github.io/llff/)
 
-Fyusion/LLFF
+[Stereo Magnification](https://github.com/google/stereo-magnification)
 
-Stereo Magnification
+[Viewer Example Code](https://github.com/augmentedperception/deepviewvideo)
 
-Viewer Example Code
+[Single View MPI Viewer Overview](https://single-view-mpi.github.io/)
 
-Single View MPI Viewer Overview
+[Viewer Example](https://single-view-mpi.github.io/view.html?i=7)
 
-Viewer Example
-
-Our Viewer Repository
+[Our Viewer Repository](https://github.com/drury-apollo/MPI_Viewer)
