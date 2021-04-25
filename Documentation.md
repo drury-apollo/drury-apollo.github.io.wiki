@@ -1,11 +1,37 @@
 
 
-Immersive Light Field
+# Immersive Light Field
 
-The goal of this project is to create an immersive light field that will reconstruct new view angles from several input images, create a layered mesh representation of the input images, observe the behavior of reflective and transparent surfaces, and be able to do this for a variety of scenes with varying textures and details.
+## Table of Contents
+* [Description](#description)
 
-Components
+* [Components](#components)
 
+* [Image Capturing](#image-capturing)
+
+     * [Unreal Engine](#unreal-engine)
+
+     * [Physical Cameras](#physical-cameras)
+
+* [Image Processing](#image-processing)
+
+     * [Facebook360](#facebook360)
+
+     * [Fyusion Local Light Field Fusion](#fyusion-local-light-field-fusion)
+
+     * [Stereo Magnification](#stereo-magnification)
+
+* [Web Viewer](#web-viewer)
+
+* [Images for Viewer](#images-for-viewer)
+
+* [Resources](#resources)
+
+
+## Description
+For this project, we have created an immersive light field using two input images. We are able to look around in a scene from synthetic viewing angles created by stacking transparent layers. While we captured several scenes with various textures and details, we had a particular interest in observing the behavior of reflective and transparent surfaces.
+
+## Components
 There are two main components to this project - image capturing and image processing. Our final image capturing setup involves five raspberry pi cameras that capture images simultaneously. The image processing involved a variety of components, repositories, and trial and error that will be touched more upon later.
 
 TODO: expand upon this
@@ -14,9 +40,9 @@ More UI based components include the web viewer for the images and the project o
 
 Project Overview: https://sarahlester.xyz/project.html
 
-Image Capturing
+## Image Capturing
 
-Unreal Engine
+### Unreal Engine
 
 The first thing that we needed to do was to capture images so that we could process them.
 
@@ -24,17 +50,17 @@ Repository: https://github.com/drury-apollo/unreal-scene
 
 In order to use this, install Unreal Engine, clone this repository, and run the code. There are more instructions in the README of the repository.
 
-Physical Cameras
+### Physical Cameras
 
 We chose to switch to a physical camera rig to more easily have realistic lighting and materials within the shots produced. This rig involved five raspberry pi cameras that would take images simultaneously.
 
-These cameras are mounted on a fully 3d printed frame. FIles for the mounting hardware: https://www.tinkercad.com/things/1pthrph8PLP-cameraclip https://www.tinkercad.com/things/fmsng73f2aj-sizzling-elzing
+These cameras are mounted on a fully 3d printed frame. Files for the mounting hardware: https://www.tinkercad.com/things/1pthrph8PLP-cameraclip https://www.tinkercad.com/things/fmsng73f2aj-sizzling-elzing
 
 We used the 3DU repository for simultaneous image capturing (you may need to ask for permission to get access to this): https://github.com/MCS-Drury/3DU
 
-Image Processing
+## Image Processing
 
-Facebook360
+### Facebook360
 
 This is the main academic paper that we based our research on: https://storage.googleapis.com/immersive-lf-video-siggraph2020/ImmersiveLightFieldVideoWithALayeredMeshRepresentation.pdf
 
@@ -44,7 +70,7 @@ In order the estimate the depth of objects within a scene, we first used this Fa
 
 TODO: Information about setup?
 
-Fyusion Local Light Field Fusion
+### Fyusion Local Light Field Fusion
 
 This has a tensorflow implementation to create new view synthesis using sparse input images.
 
@@ -52,13 +78,12 @@ Link to repository: https://bmild.github.io/llff/
 
 TODO: more information about this
 
-Stereo Magnification: Learning View Synthesis using Multiplane Images
-
+### Stereo Magnification
 Link to repository: https://github.com/google/stereo-magnification
 
 TODO: more information
 
-Web Viewer
+## Web Viewer
 
 The next order of business was to create a web viewer for the images.
 
@@ -70,12 +95,13 @@ Viewer Example: https://single-view-mpi.github.io/view.html?i=7
 
 TODO: More in-depth
 
-Images for Viewer
+## Images for Viewer
 
 Considered using Facebook360, but realized that the output for that code is a video. Instead of having a video, it would be better to have multiple layers for the image so that we can stack those image layers to create a “moving” image.
 
 TODO: More in-depth
-All Links: 
+
+## Resources 
 
 [Project Overview Website](https://sarahlester.xyz/project.html)
 
