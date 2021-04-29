@@ -1,6 +1,2 @@
-Welcome to the immersive-light-field wiki!
-
-[Trello](https://trello.com/b/6ENkaB0x/team-apollo)
-
-
-[Viewer Demo](https://drury-apollo.github.io/)
+## Description
+For this project, we have created an immersive light field using two input images. We are able to look around in a scene from synthetic viewing angles created by stacking transparent layers. While we captured several scenes with various textures and details, we had a particular interest in observing the behavior of reflective and transparent surfaces.
