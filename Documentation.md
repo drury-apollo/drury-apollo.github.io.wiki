@@ -72,28 +72,40 @@ TODO: Information about setup?
 
 ### Fyusion Local Light Field Fusion
 
-This has a tensorflow implementation to create new view synthesis using sparse input images.
+This has a tensorflow implementation to create new view synthesis using sparse input images. 
 
 Link to repository: https://bmild.github.io/llff/
 
-TODO: more information about this
 
 ### Stereo Magnification
-Link to repository: https://github.com/google/stereo-magnification
 
-TODO: more information
+This is the main repository that we ended up using to process the images. We ran this within Google Colab code blocks.
+
+Demo: https://www.youtube.com/watch?v=f5iEyC1VCX8
+
+Link to repository: https://github.com/google/stereo-magnification
 
 ## Web Viewer
 
-The next order of business was to create a web viewer for the images.
+The next order of business was to create a web viewer to immersively view 2D images from different perspectives. The Multiplane Image (MPI) Viewer is a simple web viewer to showcase the effectiveness of immersive light field algorithms on objects with various textures and details. 
+
+The Viewer Includes:
+
+- Image Navigation for viewing different scenes
+- Layers at the bottom of the screen representing the transparent depth layers of each scene
+- Movement and Image Control with static and dynamic grid options
+- Option to see depth map
+- Amount of time it originally took to render the scene
+
+You can see the viewer in action here: https://drury-apollo.github.io/
+
+Hover your mouse over the viewer to see how the scene would look from different perspectives.
 
 Complex and Simple viewer from people that wrote the original paper: https://github.com/augmentedperception/deepviewvideo
 
-Single View MPI: https://single-view-mpi.github.io/
+Single View MPI Example: https://single-view-mpi.github.io/
 
 Viewer Example: https://single-view-mpi.github.io/view.html?i=7
-
-TODO: More in-depth
 
 ## Images for Viewer
 
