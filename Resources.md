@@ -10,7 +10,7 @@
 
 [Fyusion/LLFF](https://bmild.github.io/llff/)
 
-[Stereo Magnification](https://github.com/google/stereo-magnification)
+[Stereo Magnification](https://github.com/drury-apollo/Stereo-Mag)
 
 [Viewer Example Code](https://github.com/augmentedperception/deepviewvideo)
 
