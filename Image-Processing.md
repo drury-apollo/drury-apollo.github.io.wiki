@@ -1,9 +1,5 @@
 ## Facebook360
 
-This is the main academic paper that we based our research on: https://storage.googleapis.com/immersive-lf-video-siggraph2020/ImmersiveLightFieldVideoWithALayeredMeshRepresentation.pdf
-
-It goes more in-depth into how they went about creating a camera rig and using those images captured to create a layered-mesh representation of the images.
-
 In order the estimate the depth of objects within a scene, we first used this Facebook360 repository: https://facebook.github.io/facebook360_dep/
 
 TODO: Information about setup?
