@@ -13,6 +13,6 @@ Project Overview: https://sarahlester.xyz/project.html
 ## Pipeline
 There were four main steps to our process. 
 1. Gather images
-2. View interpolation - Interpolate 32 new images with a-layers
+2. View interpolation - Interpolate 32 new images with alpha channels
 3. Upload to MPI Viewer - Combine 32 images for an immersive viewing experience
 4. Analyze scenes - Analysis of the efficacy of modern MPI implementations on various scenes
