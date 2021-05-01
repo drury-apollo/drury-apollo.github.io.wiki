@@ -1,12 +1,13 @@
 ## Facebook360
 
-In order the estimate the depth of objects within a scene, we first used this Facebook360 repository: https://facebook.github.io/facebook360_dep/
+We were originally provided the Facebook360 repository to handle depth estimations within a scene. We did not end up using this repository since the final output is VR video, and we needed a more accessible solution.
 
-TODO: Information about setup?
+Link to repository: https://facebook.github.io/facebook360_dep/
+
 
 ## Fyusion Local Light Field Fusion
 
-This has a tensorflow implementation to create new view synthesis using sparse input images. 
+This has a tensorflow implementation to create new view synthesis using sparse input images. We did not end up using this repository due to memory limitations.
 
 Link to repository: https://bmild.github.io/llff/
 
@@ -15,6 +16,8 @@ Link to repository: https://bmild.github.io/llff/
 
 This is the main repository that we ended up using to process the images. We ran this within Google Colab code blocks.
 
-Demo: https://www.youtube.com/watch?v=f5iEyC1VCX8
+Link to repository: https://github.com/drury-apollo/Stereo-Mag
 
-Link to repository: https://github.com/google/stereo-magnification
+Demo: https://colab.research.google.com/drive/192LJRuRRsbdHP4ekVLgB79F_SXfmKZMV?usp=sharing
+
+Video Walkthrough: https://www.youtube.com/watch?v=f5iEyC1VCX8
