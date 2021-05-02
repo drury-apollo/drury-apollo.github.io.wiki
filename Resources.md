@@ -12,6 +12,8 @@
 
 [Stereo Magnification](https://github.com/drury-apollo/Stereo-Mag)
 
+[Stereo Magnification Colab](https://colab.research.google.com/drive/192LJRuRRsbdHP4ekVLgB79F_SXfmKZMV?usp=sharing)
+
 [Viewer Example Code](https://github.com/augmentedperception/deepviewvideo)
 
 [Single View MPI Viewer Overview](https://single-view-mpi.github.io/)
