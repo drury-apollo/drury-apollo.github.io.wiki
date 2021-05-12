@@ -14,7 +14,7 @@ These cameras are mounted on a fully 3d printed frame. Files for the mounting ha
 
 You can used the 3DU repository for simultaneous image capturing (you may need to ask for permission to get access to this): https://github.com/MCS-Drury/3DU
 
-However for stationary objects you can also capture images asynchronously which is much easier to set up. 
+However, for stationary objects you can also capture images asynchronously which is much easier to set up. 
 1. To do this you can fallow the instruction here to ssh into the raspberry pi using these instructions:
 https://www.raspberrypi.org/documentation/remote-access/ssh/
 2. Set up a raspberry pi for taking pictures: 
